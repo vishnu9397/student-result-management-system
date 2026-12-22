@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #f4f6fb; color: #1f2430; }
+header { background: linear-gradient(135deg, #1d4ed8, #6d28d9); color: #fff; padding: 20px; text-align: center; }
+header h1 { margin: 0; font-size: 1.6rem; }
+header p { margin: 4px 0 12px; opacity: .9; }
+nav a { color: #fff; text-decoration: none; margin: 0 10px; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+footer { text-align: center; color: #6b7280; padding: 24px; font-size: .9rem; }
+.card { background: #fff; border-radius: 12px; padding: 24px; box-shadow: 0 2px 10px rgba(0,0,0,.08); margin: 16px 0; }
+.narrow { max-width: 420px; margin: 32px auto; }
+label { display: block; margin: 12px 0; font-weight: 600; }
+input, select { display: block; width: 100%; padding: 10px; margin-top: 6px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 1rem; }
+button, .btn { background: #1d4ed8; color: #fff; border: 0; padding: 10px 18px; border-radius: 8px; cursor: pointer; font-weight: 600; text-decoration: none; display: inline-block; margin: 6px 4px 6px 0; }
+button:hover, .btn:hover { background: #1e40af; }
+button.secondary { background: #6d28d9; }
+button.link { background: none; color: #1d4ed8; padding: 0; margin: 0; }
+button.danger { color: #dc2626; }
+form.inline { display: inline; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.08); margin: 16px 0; }
+th { background: #1d4ed8; color: #fff; text-align: left; }
+th, td { padding: 11px 14px; border-bottom: 1px solid #e5e7eb; }
+tr.total { font-weight: 700; background: #eef2ff; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 16px 0; }
+.stat { background: #fff; border-radius: 12px; padding: 20px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,.08); color: #6b7280; }
+.stat span { display: block; font-size: 1.7rem; font-weight: 800; color: #1d4ed8; }
+.pass { color: #16a34a; font-weight: 700; }
+.fail { color: #dc2626; font-weight: 700; }
+.error { color: #dc2626; font-weight: 600; }
+.hint { color: #6b7280; font-size: .9rem; }
+.search { display: flex; gap: 8px; align-items: center; }
+.search input { flex: 1; }
+.marksheet h2, .marksheet h3 { text-align: center; margin: 4px 0; }
+@media print {
+  header, footer, .no-print, nav { display: none !important; }
+  body { background: #fff; }
+  .marksheet { box-shadow: none; border: 2px solid #1f2430; }
+}
